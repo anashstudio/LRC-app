@@ -1,0 +1,17 @@
+{
+  "appId": "ir.zaiemco.lrc",
+  "appName": "سامانه کتابخانه",
+  "webDir": "dist",
+  "android": {
+    "allowMixedContent": true,
+    "adjustMarginsForEdgeToEdge": "force"
+  },
+  "server": {
+    "androidScheme": "https",
+    "url": "https://LRC.zaiem-co.ir",
+    "allowNavigation": [
+      "lrc.zaiem-co.ir",
+      "*.zaiem-co.ir"
+    ]
+  }
+}

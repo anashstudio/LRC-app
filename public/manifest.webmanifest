@@ -1,0 +1,19 @@
+{
+  "name": "سامانه مدیریت کتابخانه و امانت جزوات",
+  "short_name": "کتابخانه",
+  "description": "اپلیکیشن موبایل و سامانه تحت وب مدیریت امانت کتاب، پایش جزوات و بانک پرسنل",
+  "start_url": "/",
+  "display": "standalone",
+  "dir": "rtl",
+  "lang": "fa",
+  "background_color": "#f8fafc",
+  "theme_color": "#0f172a",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
